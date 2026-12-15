@@ -116,7 +116,7 @@ function sanitizeFilename(name) {
   const stocks = [
     { file: 'アップル.csv', code: 'NASDAQ:AAPL', name: 'アップル' },
     { file: 'マイクロソフト.csv', code: 'NASDAQ:MSFT', name: 'マイクロソフト' },
-    { file: 'グーグル.csv', code: 'NASDAQ:GOOG', name: 'グーグル' },
+    { file: 'グーグル.csv', code: 'NASDAQ:GOOGL', name: 'グーグル' },
     { file: 'アマゾン.csv', code: 'NASDAQ:AMZN', name: 'アマゾン' },
     { file: 'エヌビディア.csv', code: 'NASDAQ:NVDA', name: 'エヌビディア' },
     { file: 'メタ.csv', code: 'NASDAQ:META', name: 'メタ' },
