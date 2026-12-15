@@ -271,6 +271,26 @@ const maps = {
       "137.csv"
     ],
     [
+      "コアウィーブ.csv",
+      "138.csv"
+    ],
+    [
+      "アンソロピック.csv",
+      "139.csv"
+    ],
+    [
+      "スペースＸ.csv",
+      "140.csv"
+    ],
+    [
+      "ネオクラウドETF(Roundhill).csv",
+      "141.csv"
+    ],
+    [
+      "メモリーETF(Roundhill).csv",
+      "142.csv"
+    ],
+    [
       "香港ハンセン指数.csv",
       "082.csv"
     ],

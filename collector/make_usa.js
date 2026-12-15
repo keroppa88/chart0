@@ -151,6 +151,11 @@ function sanitizeFilename(name) {
     { file: 'BYD(中).csv', code: 'SHE:002594', name: 'BYD(中)' },
     { file: 'SMIC(中).csv', code: 'HKG:0981', name: 'SMIC(中)' },
     { file: 'NAURA(中).csv', code: 'SHE:002371', name: 'NAURA(中)' },
+    { file: 'コアウィーブ.csv', code: 'NASDAQ:CRWV', name: 'コアウィーブ' },
+    { file: 'アンソロピック.csv', code: 'NASDAQ:ANT', name: 'アンソロピック' },
+    { file: 'スペースＸ.csv', code: 'NASDAQ:SPCX', name: 'スペースＸ' },
+    { file: 'ネオクラウドETF(Roundhill).csv', code: 'NASDAQ:NCLD', name: 'ネオクラウドETF(Roundhill)' },
+    { file: 'メモリーETF(Roundhill).csv', code: 'BATS:DRAM', name: 'メモリーETF(Roundhill)' },
   ];
 
   for (const stock of stocks) {
